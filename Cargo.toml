@@ -1,0 +1,7 @@
+[package]
+authors = ["Rahul Menon"]
+name = "orbmech-kepler"
+version = "0.9.4"
+edition = "2021"
+description = "Two-body orbital mechanics helpers: circular/escape velocity, vis-viva, orbital period, and a Kepler-equation solver."
+license = "Apache-2.0"
